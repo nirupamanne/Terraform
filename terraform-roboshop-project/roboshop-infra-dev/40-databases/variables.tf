@@ -1,15 +1,17 @@
 variable "project" {
-    default = "roboshop"
+  default = "roboshop"
 }
 
 variable "environment" {
-    default = "dev"
+  default = "dev"
 }
 
 variable "zone_id" {
-    default = "Z01595761DU8O4AX48D6A"
+  #default = "Z01595761DU8O4AX48D6A"
+  default = "Z0287453XCRZMU34KKW9"
 }
 
 variable "domain_name" {
-    default = "daws92s.store"
+  #default = "daws92s.store"
+  default = "nirupadevops.online"
 }
