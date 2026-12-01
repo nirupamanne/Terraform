@@ -3,6 +3,7 @@
 
 component=$1
 environment=$2
+app_version=$3
 
 # Install Ansible and Git
 dnf install ansible git -y
